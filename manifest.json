@@ -1,0 +1,20 @@
+{
+  /*
+   | This file is automatically updated by ModManifestBuilder
+   | when the project is compiled.
+   | 
+   | Changes made to this file may be overwritten.
+   | 
+   */
+  "$schema": "https://smapi.io/schemas/manifest.json",
+  "UniqueID": "handwrittenhello.VF",
+  "Name": "Festival of the Veil",
+  "Author": "handwrittenhello",
+  "Version": "1.0.0-Debug",
+  "Description": "Adds a custom festival during fall where the veil between life and death is thin, ghosts walk the earth visible to the living, and the departed are honored with food and offerings.",
+  "MinimumApiVersion": "4.0.0",
+  "EntryDll": "VeilFestival.dll",
+  "UpdateKeys": [
+    "Nexus:39341"
+  ]
+}
